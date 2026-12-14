@@ -19,6 +19,6 @@ b.o: b.c
 	$(CC) -c $^ -o $@ $(CFLAGS) $(CPPFLAGS) 
 
 clean:
-	rm -f *.core *.o a > /dev/null 2>&1
+	rm -f *.core *.o a b > /dev/null 2>&1
 
 .PHONY: all clean
