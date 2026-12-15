@@ -2,7 +2,7 @@ CC := clang
 
 CFLAGS := -std=c11 -Wall -Wextra -pedantic
 CPPFLAGS :=
-LDFLAGS :=
+LDFLAGS := -lm
 
 all: a b
 
